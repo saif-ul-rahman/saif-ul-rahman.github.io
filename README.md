@@ -2,9 +2,9 @@
 
 A dependency-free Jekyll portfolio designed for GitHub Pages. It uses semantic HTML, responsive CSS, and Markdown posts.
 
-## Personalize
+## Content
 
-Update `YOUR NAME`, `hello@example.com`, and the GitHub/LinkedIn URLs in `_layouts/default.html` and `index.html`. Project content lives in `index.html`; articles live in `_posts/` and follow Jekyll's `YYYY-MM-DD-title.md` naming convention.
+The portfolio home content lives in `index.html`, featured projects in `projects/index.html`, and articles in `_posts/` using Jekyll's `YYYY-MM-DD-title.md` naming convention.
 
 ## Deploy with GitHub Pages
 
